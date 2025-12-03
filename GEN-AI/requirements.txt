@@ -1,0 +1,15 @@
+numpy
+pandas
+ipykernel
+lxml
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+Flask
+plotly
+nbformat
+xgboost
+kneed
+nltk
